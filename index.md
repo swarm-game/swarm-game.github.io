@@ -15,7 +15,7 @@ or [see how you can
 contribute](https://github.com/swarm-game/swarm/blob/main/CONTRIBUTING.md)!
 
 ![World 0 after scanning a tree and making a
-log.](/images/tutorial/log.png)
+log.](/images/log-0.9.png)
 
 Features include:
 

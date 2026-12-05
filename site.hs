@@ -2,9 +2,11 @@
 
 {- cabal:
 build-depends:
-  base >= 4.18 && < 4.22,
+  base >= 4.18 && < 4.23,
   filepath ^>= 1.4.100.1,
   hakyll >= 4.16 && < 4.17,
+ghc-options:
+  -threaded
 -}
 {-# LANGUAGE OverloadedStrings #-}
 
