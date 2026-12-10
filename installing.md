@@ -21,8 +21,7 @@ Installing via binaries
 -----------------------
 
 Currently we have binary releases for x86 Linux (based on [Ubuntu 24.04](https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2404-Readme.md); it
-will probably work on any GNU/Linux), MacOS x86, and MacOS ARM.  We
-[hope to add a Windows binary release](https://github.com/swarm-game/swarm/issues/2667) at some point in the future.
+will probably work on any GNU/Linux), MacOS x86, MacOS ARM, and Windows.
 
 You can download the `swarm` binary and compressed data directory from
 the [latest release](https://github.com/swarm-game/swarm/releases). If
@@ -54,7 +53,7 @@ able to install with
 
     cabal install swarm
 
-Currently Swarm builds with GHC 9.6 through 9.12.
+Currently Swarm builds with GHC 9.6 through 9.14.
 
 If you don't already have the `cabal` tool, first [install
 `ghcup`](https://www.haskell.org/ghcup/), then run `ghcup install
